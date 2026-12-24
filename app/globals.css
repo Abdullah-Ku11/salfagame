@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;700&display=swap');
+body{margin:0;background:#100D1B;color:#fff;font-family:'IBM Plex Sans Arabic',sans-serif;text-align:center}
+main{max-width:480px;margin:auto;padding:16px}
+h1,h2{color:#B99AFF}
+input,textarea,select,button{font:inherit;width:100%;box-sizing:border-box;margin:6px 0;padding:12px;border-radius:14px;border:1px solid #7546C8;background:#211832;color:#fff}
+button{background:#7546C8;cursor:pointer;box-shadow:0 0 14px #7546c855}
+button.alt{background:#211832}button:disabled{opacity:.4}button.mini{width:auto;padding:2px 8px;margin:0 4px}
+.card{background:#211832;border-radius:20px;padding:16px;margin:12px 0}.story{font-size:1.3rem;white-space:pre-wrap}.err{color:#ff9b9b}
+.reveal{animation:pop .8s ease}@keyframes pop{from{transform:scale(.5);opacity:0}}
